@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Georgia:ital,wght@0,400;0,700;1,400&family=Helvetica+Neue:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0a0a0b;
+  --color-surface: #141416;
+  --color-surface-hover: rgba(255, 255, 255, 0.02);
+  --color-border: #2d2d31;
+  --color-accent: #d4af37;
+  --color-text-main: #e8e8e8;
+  --color-text-dim: #94949a;
+
+  --font-sans: 'Helvetica Neue', Arial, sans-serif;
+  --font-serif: 'Georgia', serif;
+}
+
+@layer utilities {
+  .prose {
+    @apply text-text-main leading-relaxed text-[14px];
+  }
+  .prose h1, .prose h2, .prose h3 {
+    @apply text-accent font-serif italic mb-4 mt-8 font-normal tracking-normal flex items-center gap-2;
+  }
+  .prose h1 { @apply text-[1.5rem]; }
+  .prose h2 { @apply text-[1rem] border-b border-border pb-2; }
+  .prose h3 { 
+    @apply text-[11px] font-sans font-bold uppercase tracking-[1px] text-text-dim not-italic border-none pb-0 mt-6;
+  }
+  .prose p { @apply mb-4 text-[14px]; }
+  
+  .prose ul, .prose ol { @apply mb-4 ml-0 list-none; }
+  
+  .prose li { @apply mb-2 pl-4 relative text-[14px]; }
+  .prose ul > li::before {
+    content: '•';
+    @apply absolute left-0 text-accent;
+  }
+  .prose ol { counter-reset: item; }
+  .prose ol > li::before {
+    counter-increment: item;
+    content: counter(item) ". ";
+    @apply absolute left-0 text-accent font-serif italic;
+  }
+
+  .prose strong { @apply font-semibold text-white; }
+  .prose blockquote { @apply border-l-4 border-accent pl-4 italic text-text-dim my-4; }
+  
+  /* Table styling */
+  .prose table { @apply w-full text-left border-collapse mb-6 mt-2 text-[13px]; }
+  .prose th { @apply border-b border-border p-2 font-normal text-text-dim uppercase text-[11px]; }
+  .prose td { @apply border-[1px] border-border/50 p-2 text-text-main align-top; }
+  .prose tr:last-child td { @apply border-b-0; }
+  
+  /* SWOT specific pseudo-styling */
+  .prose p strong:first-child { 
+    @apply text-accent text-[10px] uppercase tracking-wider block mb-1 font-bold not-italic font-sans;
+  }
+}
+
+body {
+  @apply bg-bg min-h-screen text-text-main font-sans;
+}
