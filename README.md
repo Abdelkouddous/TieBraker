@@ -1,20 +1,25 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# TieBraker: AI-Powered Decision Assistant 🤖⚖️
 
-# Run and deploy your AI Studio app
+TieBraker is an intelligent application designed to resolve complex choices and break deadlocks using advanced AI. By evaluating inputs objectively, the integrated AI assistant acts as a digital mediator to streamline the decision-making workflow and provide clarity.
 
-This contains everything you need to run your app locally.
+## 🚀 Key Features
+- **AI-Driven Insights:** Direct integration with the Gemini API to generate weighted, analytical perspectives on user dilemmas.
+- **Type-Safe Architecture:** Built heavily with TypeScript to ensure runtime stability and highly maintainable code.
+- **Responsive UI:** Clean, modern interface optimized for seamless user interaction and rapid prompt execution.
 
-View your app in AI Studio: https://ai.studio/apps/78eb7223-4d86-4726-9865-a3d63a1bf013
+## 💻 Tech Stack
+- **Core Languages:** TypeScript, HTML, CSS
+- **AI Engine:** Google Gemini API
+- **Runtime Environment:** Node.js
 
-## Run Locally
+## 🛠️ Local Development
 
-**Prerequisites:**  Node.js
+**Prerequisites:**
+- [Node.js](https://nodejs.org/) installed on your machine.
+- A valid [Gemini API Key](https://aistudio.google.com/app/apikey).
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+**Installation Steps:**
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/Abdelkouddous/TieBraker.git](https://github.com/Abdelkouddous/TieBraker.git)
+   cd TieBraker
